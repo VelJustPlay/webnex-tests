@@ -389,8 +389,30 @@
 }
 
 .pack__foot {
+  display: grid;
+  gap: 10px;
   margin-top: auto;
   padding-top: 22px;
+}
+
+.pack__demo {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 8px;
+  padding-bottom: 6px;
+  border-bottom: 1px solid var(--line);
+  font-family: var(--mono);
+  font-size: 9px;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--muted);
+  text-decoration: none;
+}
+
+.pack__demo:hover {
+  color: var(--ink);
+  border-color: var(--line-2);
 }
 
 .pack__pick {
@@ -1236,7 +1258,13 @@
   }
 
   .pack__foot {
+    gap: 8px;
     padding-top: 16px;
+  }
+
+  .pack__demo {
+    font-size: 9px;
+    letter-spacing: 0.04em;
   }
 
   .pack__pick {

@@ -19,7 +19,7 @@
     }, 2500);
   </script>
   <link rel="stylesheet" href="assets/styles.css?v=5">
-  <link rel="stylesheet" href="assets/liquid.css?v=5">
+  <link rel="stylesheet" href="assets/liquid.css?v=6">
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
@@ -285,6 +285,7 @@
             '<p class="pack__desc">' + plan.desc + "</p>" +
             '<ul class="pack__list">' + items + "</ul>" +
             '<div class="pack__foot">' +
+              '<a class="pack__demo" href="demos/plan.html?plan=' + encodeURIComponent(plan.key) + '"><span>View demo</span><span aria-hidden="true">↗</span></a>' +
               '<a class="btn pack__pick" href="edit.html?plan=' + encodeURIComponent(plan.key) + '">Choose <span class="pack__pick-price">· €' + data.formatPrice(plan.price) + "</span></a>" +
             "</div>" +
           "</article>";
