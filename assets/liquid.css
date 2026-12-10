@@ -340,8 +340,27 @@
   background: var(--line-2);
 }
 
+.pack__signature {
+  margin-top: 13px;
+  padding-top: 11px;
+  border-top: 1px dashed var(--line);
+  font-size: 12.5px;
+  line-height: 1.5;
+  color: var(--ink);
+}
+
+.pack__signature span {
+  display: block;
+  margin-bottom: 3px;
+  font-family: var(--mono);
+  font-size: 8px;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+
 .pack__desc {
-  margin-top: 14px;
+  margin-top: 12px;
   max-width: 46ch;
   font-size: 13.5px;
   line-height: 1.6;
@@ -1186,8 +1205,20 @@
     letter-spacing: 0.06em;
   }
 
-  .pack__desc {
+  .pack__signature {
     margin-top: 10px;
+    padding-top: 8px;
+    font-size: 11px;
+  }
+
+  .pack__signature span {
+    margin-bottom: 2px;
+    font-size: 7px;
+    letter-spacing: 0.08em;
+  }
+
+  .pack__desc {
+    margin-top: 9px;
     font-size: 11.5px;
     line-height: 1.5;
   }
@@ -1299,6 +1330,10 @@
 
   .pack__name {
     font-size: 18px;
+  }
+
+  .pack__signature {
+    font-size: 10.5px;
   }
 
   .pack__desc {
