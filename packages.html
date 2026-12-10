@@ -19,7 +19,7 @@
     }, 2500);
   </script>
   <link rel="stylesheet" href="assets/styles.css?v=5">
-  <link rel="stylesheet" href="assets/liquid.css?v=3">
+  <link rel="stylesheet" href="assets/liquid.css?v=4">
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
@@ -257,8 +257,8 @@
     </div>
   </footer>
 
-  <script src="assets/plans.js"></script>
-  <script src="assets/order-card.js?v=14"></script>
+  <script src="assets/plans.js?v=1"></script>
+  <script src="assets/order-card.js?v=15"></script>
   <script>
     (function () {
       "use strict";
@@ -284,7 +284,7 @@
             '<p class="pack__desc">' + plan.desc + "</p>" +
             '<ul class="pack__list">' + items + "</ul>" +
             '<div class="pack__foot">' +
-              '<a class="btn pack__pick" href="edit.html?plan=' + encodeURIComponent(plan.key) + '">Choose and edit · €' + data.formatPrice(plan.price) + "</a>" +
+              '<a class="btn pack__pick" href="edit.html?plan=' + encodeURIComponent(plan.key) + '">Choose <span class="pack__pick-price">· €' + data.formatPrice(plan.price) + "</span></a>" +
             "</div>" +
           "</article>";
         }).join("");
