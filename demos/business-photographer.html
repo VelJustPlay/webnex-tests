@@ -1,0 +1,264 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Demo — Nordlicht Studio (Business) | WebNex</title>
+  <meta name="description" content="WebNex demo site for a wedding and portrait photographer. Business package, €249, six pages with work, packages and contact.">
+  <meta name="robots" content="noindex">
+  <link rel="icon" href="../assets/favicon.png" type="image/png">
+  <link rel="stylesheet" href="../assets/fonts/fonts.css">
+  <link rel="stylesheet" href="demo.css">
+  <style>
+    /* Sand, espresso and clay. Serif type, a dark cover, one wide quote band. */
+    body {
+      --bg: #efe7db;
+      --fg: #2a2118;
+      --muted: #7c6a56;
+      --line: rgba(42, 33, 24, 0.16);
+      --card: #f8f2e9;
+      --accent: #8a5a3b;
+      --accent-ink: #ffffff;
+      --radius: 4px;
+      --font-head: Georgia, "Times New Roman", serif;
+      overflow-x: hidden;
+    }
+
+    .demo-hero h1,
+    .demo-sec h2,
+    .demo-brand { font-family: var(--font-head); font-weight: 400; }
+
+    .demo-head { border-bottom: 1px solid var(--line); }
+    .demo-brand { font-size: 21px; letter-spacing: -0.01em; }
+    .demo-brand .demo-mark { border-color: var(--accent); color: var(--accent); }
+    .demo-nav a { font-size: 13.5px; }
+
+    /* dark cover, edge to edge */
+    .cover {
+      margin-inline: calc(50% - 50vw);
+      background: #241c14;
+      color: #f3ece1;
+      padding: 104px 20px 92px;
+    }
+    .cover-inner { max-width: 1120px; margin: 0 auto; }
+    .cover .demo-kicker { color: #c8a582; }
+    .cover h1 {
+      margin: 0 0 26px;
+      font-family: var(--font-head);
+      font-weight: 400;
+      font-size: clamp(46px, 9vw, 112px);
+      line-height: 0.9;
+      letter-spacing: -0.035em;
+      max-width: 14ch;
+    }
+    .cover h1 em { font-style: italic; color: #d9b48f; }
+    .cover .demo-lede { color: rgba(243, 236, 225, 0.72); max-width: 44ch; }
+    .cover .demo-actions { margin-top: 32px; }
+    .cover .demo-btn { background: #f3ece1; border-color: #f3ece1; color: #241c14; }
+    .cover .demo-btn--ghost { background: transparent; color: #f3ece1; border-color: rgba(243, 236, 225, 0.45); }
+
+    /* work grid: one large picture, two small ones */
+    .work {
+      display: grid;
+      grid-template-columns: 1.15fr 0.85fr;
+      grid-template-rows: auto auto;
+      gap: 16px;
+      margin-top: 26px;
+    }
+    .work .demo-block { min-height: 200px; }
+    .work .big { grid-row: 1 / span 2; min-height: 430px; }
+    .work .demo-block { color: rgba(42, 33, 24, 0.55); }
+
+    /* quote band */
+    .quote {
+      margin: 12px -20px 0;
+      padding: 64px 20px;
+      background: var(--accent);
+      color: #f8f2e9;
+    }
+    .quote p {
+      max-width: 1120px;
+      margin: 0 auto;
+      font-family: var(--font-head);
+      font-style: italic;
+      font-size: clamp(24px, 3.4vw, 42px);
+      line-height: 1.22;
+      letter-spacing: -0.01em;
+    }
+    .quote span {
+      display: block;
+      max-width: 1120px;
+      margin: 18px auto 0;
+      font-family: var(--font-mono);
+      font-size: 11px;
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+      color: rgba(248, 242, 233, 0.7);
+    }
+
+    /* packages with dotted leaders */
+    .leaders { list-style: none; margin: 8px 0 0; padding: 0; max-width: 620px; }
+    .leaders li {
+      display: flex;
+      align-items: baseline;
+      gap: 12px;
+      padding: 16px 0;
+      border-bottom: 1px solid var(--line);
+      font-size: 17px;
+    }
+    .leaders .dots {
+      flex: 1;
+      border-bottom: 1px dotted rgba(42, 33, 24, 0.35);
+      transform: translateY(-4px);
+    }
+    .leaders .price { font-family: var(--font-head); font-size: 19px; color: var(--accent); }
+    .leaders small { display: block; font-size: 13px; color: var(--muted); }
+
+    .about-cols {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 40px;
+      align-items: start;
+    }
+    .about-cols p { margin: 0; color: var(--muted); }
+    .about-cols .lead {
+      font-family: var(--font-head);
+      font-size: clamp(22px, 2.6vw, 30px);
+      line-height: 1.3;
+      color: var(--fg);
+    }
+
+    .contact-line { margin-top: 22px; }
+    .note-wrap { margin-top: 26px; }
+
+    @media (max-width: 760px) {
+      .work { grid-template-columns: 1fr; }
+      .work .big { grid-row: auto; min-height: 280px; }
+      .about-cols { grid-template-columns: 1fr; gap: 18px; }
+      .cover { padding: 68px 16px 60px; }
+      .quote { margin-inline: -20px; padding: 44px 20px; }
+    }
+  </style>
+</head>
+<body>
+  <div class="demo-bar">
+    <strong>WebNex demo</strong>
+    <span>Business &middot; &euro;249 &middot; 6 pages</span>
+    <div class="demo-bar-links">
+      <a href="../packages.html">Order this style</a>
+      <a href="../demos.html">All demos</a>
+      <a href="../index.html">WebNex</a>
+    </div>
+  </div>
+
+  <div class="demo-site">
+    <header class="demo-head">
+      <a class="demo-brand" href="#top"><span class="demo-mark">N</span> Nordlicht Studio</a>
+      <nav class="demo-nav" aria-label="Demo sections">
+        <a href="#work">Work</a>
+        <a href="#packages">Packages</a>
+        <a href="#about">About</a>
+        <a href="#questions">Questions</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <a class="demo-btn" href="#contact">Book a date</a>
+    </header>
+
+    <main id="top">
+      <section class="cover">
+        <div class="cover-inner">
+          <p class="demo-kicker">Weddings and portraits &middot; Hamburg</p>
+          <h1>Quiet frames.<br><em>Long memory.</em></h1>
+          <p class="demo-lede">I photograph weddings, families and portraits in daylight. No stiff poses, no grey studio walls: just the day as it really was.</p>
+          <div class="demo-actions">
+            <a class="demo-btn" href="#packages">See the packages</a>
+            <a class="demo-btn demo-btn--ghost" href="#work">View the work</a>
+          </div>
+        </div>
+      </section>
+
+      <section class="demo-sec" id="work">
+        <h2>Recent work</h2>
+        <div class="work">
+          <div class="demo-block big">Wedding &middot; Altona, June</div>
+          <div class="demo-block">Portrait &middot; studio</div>
+          <div class="demo-block">Family &middot; park</div>
+        </div>
+      </section>
+
+      <div class="quote">
+        <p>&ldquo;She was there for the quiet minutes, and those are the pictures we keep on the wall.&rdquo;</p>
+        <span>Jana and Ole &middot; wedding, 2026</span>
+      </div>
+
+      <section class="demo-sec" id="packages">
+        <h2>Packages</h2>
+        <ul class="leaders">
+          <li>
+            <span>Half day<small>Four hours, one place, 150 pictures</small></span>
+            <span class="dots" aria-hidden="true"></span>
+            <span class="price">from &euro;690</span>
+          </li>
+          <li>
+            <span>Full day<small>Ten hours, two places, 400 pictures</small></span>
+            <span class="dots" aria-hidden="true"></span>
+            <span class="price">from &euro;1.200</span>
+          </li>
+          <li>
+            <span>Studio portrait<small>One hour, two looks, 25 pictures</small></span>
+            <span class="dots" aria-hidden="true"></span>
+            <span class="price">from &euro;180</span>
+          </li>
+        </ul>
+      </section>
+
+      <section class="demo-sec" id="about">
+        <h2>About</h2>
+        <div class="about-cols">
+          <p class="lead">Twelve years behind the camera, most of them in the north. I work alone, and every picture goes to you in full size.</p>
+          <p>I started with film and never lost the habit of waiting for the right moment. A wedding day has a hundred of them, and most happen when nobody looks at the camera. I bring two bodies, a small bag of lenses and no assistant, so the room stays calm.</p>
+        </div>
+      </section>
+
+      <section class="demo-sec" id="questions">
+        <h2>Questions</h2>
+        <div class="demo-grid">
+          <div class="demo-card">
+            <h3>How long until we see the pictures?</h3>
+            <p>Two to four weeks after the shoot. A small preview comes in the first week.</p>
+          </div>
+          <div class="demo-card">
+            <h3>Do you travel?</h3>
+            <p>Yes, across the north of Germany. Travel is agreed before the date.</p>
+          </div>
+          <div class="demo-card">
+            <h3>Can we meet first?</h3>
+            <p>Always. A coffee in the studio or a call, before any money moves.</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="demo-sec" id="contact">
+        <h2>Check your date</h2>
+        <p class="demo-lede contact-line">Write two lines about the day and the place. I answer within one working day with the free dates.</p>
+        <div class="demo-grid">
+          <div class="demo-card">
+            <h3>Email</h3>
+            <p>hello@nordlicht.example</p>
+          </div>
+          <div class="demo-card">
+            <h3>Studio</h3>
+            <p>Lange Reihe 8, 20099 Hamburg</p>
+          </div>
+        </div>
+        <p class="demo-note note-wrap">Business has 6 pages, 7 link buttons, 25 pictures, a map, priority delivery and 2 updates inside the price.</p>
+      </section>
+
+      <footer class="demo-foot">
+        <span>Nordlicht Studio &mdash; demo site by WebNex</span>
+        <span>Business, &euro;249</span>
+      </footer>
+    </main>
+  </div>
+</body>
+</html>
