@@ -3951,3 +3951,68 @@ h4 {
   line-height: 1.6;
   color: var(--muted) !important;
 }
+
+/* ---------- no template tells ---------- */
+
+/* Square buttons, not pills. */
+.btn {
+  border-radius: 6px;
+}
+
+/* No sparkle, no glowing rings, no drifting orb. */
+.hero-star,
+.brandband::before,
+.cta-art {
+  display: none;
+}
+
+/* Content is simply there. No blur-in, no lift. */
+.js .reveal {
+  opacity: 1;
+  transform: none;
+  filter: none;
+  transition: none;
+}
+
+/* Footer facts read as text, not as a tiny cap row. */
+.footer-bottom {
+  text-transform: none;
+  letter-spacing: 0;
+  font-size: 12.5px;
+}
+
+/* Include rows and demo tags read as text too. */
+.includes span,
+.example-tag,
+.example-go {
+  text-transform: none;
+  letter-spacing: 0;
+}
+
+.includes span {
+  font-size: 12px;
+}
+
+.example-tag,
+.example-go {
+  font-size: 12px;
+}
+
+/* Small labels on the thank you page. */
+.thanks-label,
+.link-quiet,
+.thanks-steps h3 {
+  text-transform: none;
+  letter-spacing: 0;
+}
+
+.thanks-label,
+.link-quiet {
+  font-size: 12.5px;
+}
+
+.thanks-steps h3 {
+  font-family: var(--sans);
+  font-size: 15px;
+  font-weight: 600;
+}
