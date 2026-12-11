@@ -31,7 +31,7 @@
 
   var plans = [
     {
-      key: "landing", name: "Landing", tag: "Launch", price: 99,
+      key: "landing", name: "Landing", tag: "Launch", price: 74,
       pages: 1, links: 2, images: 5, maps: 0, priority: 0, animation: 0, updates: 0,
       meta: "1 page",
       signature: "Full-screen launch with one action",
@@ -39,7 +39,7 @@
       includes: ["1 page", "2 link buttons", "Up to 5 pictures", "One action", "Files handed over"]
     },
     {
-      key: "essential", name: "Essential", tag: "Brochure", price: 119,
+      key: "essential", name: "Essential", tag: "Brochure", price: 89,
       pages: 2, links: 3, images: 8, maps: 0, priority: 0, animation: 0, updates: 1,
       meta: "2 pages",
       signature: "Two-page brochure, no extra sections",
@@ -47,7 +47,7 @@
       includes: ["2 pages", "3 link buttons", "Up to 8 pictures", "Contact block", "1 update"]
     },
     {
-      key: "gallery", name: "Gallery", tag: "Image", price: 139,
+      key: "gallery", name: "Gallery", tag: "Image", price: 104,
       pages: 2, links: 4, images: 20, maps: 0, priority: 0, animation: 0, updates: 1,
       meta: "2 pages",
       signature: "Photo-wall home with a lightbox",
@@ -55,7 +55,7 @@
       includes: ["2 pages", "4 link buttons", "Up to 20 pictures", "Lightbox viewer", "1 update"]
     },
     {
-      key: "starter", name: "Starter", tag: "Core", price: 149,
+      key: "starter", name: "Starter", tag: "Core", price: 112,
       pages: 3, links: 4, images: 15, maps: 1, priority: 0, animation: 0, updates: 1,
       meta: "3 pages",
       signature: "Three clear pages and a map",
@@ -63,7 +63,7 @@
       includes: ["3 pages", "4 link buttons", "Up to 15 pictures", "Google Maps", "1 update"]
     },
     {
-      key: "split", name: "Split", tag: "Layout", price: 169,
+      key: "split", name: "Split", tag: "Layout", price: 127,
       pages: 3, links: 5, images: 14, maps: 1, priority: 0, animation: 0, updates: 1,
       meta: "3 pages",
       signature: "Split-screen home: image one side, text the other",
@@ -71,7 +71,7 @@
       includes: ["3 pages", "5 link buttons", "Up to 14 pictures", "Split-screen home", "1 update"]
     },
     {
-      key: "cards", name: "Cards", tag: "Layout", price: 179,
+      key: "cards", name: "Cards", tag: "Layout", price: 134,
       pages: 3, links: 5, images: 18, maps: 1, priority: 0, animation: 0, updates: 1,
       meta: "3 pages",
       signature: "Sections built from short cards",
@@ -79,7 +79,7 @@
       includes: ["3 pages", "5 link buttons", "Up to 18 pictures", "Card sections", "1 update"]
     },
     {
-      key: "journal", name: "Journal", tag: "Text", price: 189,
+      key: "journal", name: "Journal", tag: "Text", price: 142,
       pages: 4, links: 6, images: 12, maps: 0, priority: 1, animation: 0, updates: 2,
       meta: "4 pages",
       signature: "Dated article list and clean article page",
@@ -87,7 +87,7 @@
       includes: ["4 pages", "6 link buttons", "Up to 12 pictures", "Article list", "2 updates"]
     },
     {
-      key: "map", name: "Map", tag: "Place", price: 199,
+      key: "map", name: "Map", tag: "Place", price: 149,
       pages: 4, links: 6, images: 16, maps: 1, priority: 1, animation: 0, updates: 2,
       meta: "4 pages",
       signature: "Map and address above the fold",
@@ -95,7 +95,7 @@
       includes: ["4 pages", "6 link buttons", "Up to 16 pictures", "Map-first home", "2 updates"]
     },
     {
-      key: "catalogue", name: "Catalogue", tag: "Image", price: 219,
+      key: "catalogue", name: "Catalogue", tag: "Image", price: 164,
       pages: 5, links: 7, images: 30, maps: 0, priority: 1, animation: 0, updates: 2,
       meta: "5 pages",
       signature: "Category grid with a page for each group",
@@ -103,7 +103,7 @@
       includes: ["5 pages", "7 link buttons", "Up to 30 pictures", "Category grid", "2 updates"]
     },
     {
-      key: "event", name: "Event", tag: "Schedule", price: 229,
+      key: "event", name: "Event", tag: "Schedule", price: 172,
       pages: 5, links: 7, images: 14, maps: 1, priority: 1, animation: 0, updates: 2,
       meta: "5 pages",
       signature: "Schedule blocks with dates and times",
@@ -111,7 +111,7 @@
       includes: ["5 pages", "7 link buttons", "Up to 14 pictures", "Schedule blocks", "2 updates"]
     },
     {
-      key: "directory", name: "Directory", tag: "List", price: 239,
+      key: "directory", name: "Directory", tag: "List", price: 179,
       pages: 5, links: 8, images: 12, maps: 0, priority: 1, animation: 0, updates: 2,
       meta: "5 pages",
       signature: "Index list of names, text and links",
@@ -119,7 +119,7 @@
       includes: ["5 pages", "8 link buttons", "Up to 12 pictures", "Entry list", "2 updates"]
     },
     {
-      key: "business", name: "Business", tag: "Full", price: 249,
+      key: "business", name: "Business", tag: "Full", price: 187,
       pages: 6, links: 8, images: 32, maps: 1, priority: 1, animation: 0, updates: 2,
       meta: "6 pages",
       signature: "Six pages, no missing common section",
@@ -127,7 +127,7 @@
       includes: ["6 pages", "8 link buttons", "Up to 32 pictures", "Priority delivery", "2 updates"]
     },
     {
-      key: "video", name: "Video", tag: "Motion", price: 269,
+      key: "video", name: "Video", tag: "Motion", price: 202,
       pages: 6, links: 9, images: 12, maps: 0, priority: 1, animation: 0, updates: 3,
       meta: "6 pages",
       signature: "Video wall with one film first",
@@ -135,7 +135,7 @@
       includes: ["6 pages", "9 link buttons", "Up to 12 pictures", "Video wall", "3 updates"]
     },
     {
-      key: "audio", name: "Audio", tag: "Sound", price: 279,
+      key: "audio", name: "Audio", tag: "Sound", price: 209,
       pages: 7, links: 9, images: 8, maps: 0, priority: 1, animation: 0, updates: 3,
       meta: "7 pages",
       signature: "Episode list with short notes",
@@ -143,7 +143,7 @@
       includes: ["7 pages", "9 link buttons", "Up to 8 pictures", "Episode list", "3 updates"]
     },
     {
-      key: "timeline", name: "Timeline", tag: "Story", price: 289,
+      key: "timeline", name: "Timeline", tag: "Story", price: 217,
       pages: 7, links: 10, images: 24, maps: 0, priority: 1, animation: 0, updates: 3,
       meta: "7 pages",
       signature: "Chronological layout from start to now",
@@ -151,7 +151,7 @@
       includes: ["7 pages", "10 link buttons", "Up to 24 pictures", "Timeline layout", "3 updates"]
     },
     {
-      key: "multilingual", name: "Multilingual", tag: "Language", price: 299,
+      key: "multilingual", name: "Multilingual", tag: "Language", price: 224,
       pages: 8, links: 10, images: 24, maps: 1, priority: 1, animation: 0, updates: 3,
       meta: "8 pages",
       signature: "Two languages and a switch on every page",
@@ -159,7 +159,7 @@
       includes: ["8 pages", "10 link buttons", "Up to 24 pictures", "Two languages", "3 updates"]
     },
     {
-      key: "lookbook", name: "Lookbook", tag: "Image", price: 319,
+      key: "lookbook", name: "Lookbook", tag: "Image", price: 239,
       pages: 8, links: 11, images: 60, maps: 0, priority: 1, animation: 0, updates: 3,
       meta: "8 pages",
       signature: "Large spreads in a slow sequence",
@@ -167,7 +167,7 @@
       includes: ["8 pages", "11 link buttons", "Up to 60 pictures", "Large image spreads", "3 updates"]
     },
     {
-      key: "studio", name: "Studio", tag: "Image", price: 329,
+      key: "studio", name: "Studio", tag: "Image", price: 247,
       pages: 9, links: 11, images: 48, maps: 0, priority: 1, animation: 0, updates: 3,
       meta: "9 pages",
       signature: "Full-bleed gallery with quiet captions",
@@ -175,7 +175,7 @@
       includes: ["9 pages", "11 link buttons", "Up to 48 pictures", "Full-bleed gallery", "3 updates"]
     },
     {
-      key: "motion", name: "Motion", tag: "Motion", price: 349,
+      key: "motion", name: "Motion", tag: "Motion", price: 262,
       pages: 9, links: 12, images: 30, maps: 0, priority: 1, animation: 1, updates: 3,
       meta: "9 pages",
       signature: "Sections that reveal as you scroll",
@@ -183,7 +183,7 @@
       includes: ["9 pages", "12 link buttons", "Up to 30 pictures", "Scroll motion", "3 updates"]
     },
     {
-      key: "press", name: "Press", tag: "Kit", price: 359,
+      key: "press", name: "Press", tag: "Kit", price: 269,
       pages: 10, links: 12, images: 20, maps: 0, priority: 1, animation: 0, updates: 3,
       meta: "10 pages",
       signature: "Media kit with logos, facts and files",
@@ -191,7 +191,7 @@
       includes: ["10 pages", "12 link buttons", "Up to 20 pictures", "Media kit page", "3 updates"]
     },
     {
-      key: "prime", name: "Prime", tag: "Custom", price: 369,
+      key: "prime", name: "Prime", tag: "Custom", price: 277,
       pages: 10, links: 13, images: 40, maps: 1, priority: 1, animation: 1, updates: 3,
       meta: "10 pages",
       signature: "One custom idea in the home",
@@ -199,7 +199,7 @@
       includes: ["10 pages", "13 link buttons", "Up to 40 pictures", "Custom home", "3 updates"]
     },
     {
-      key: "compare", name: "Compare", tag: "Text", price: 379,
+      key: "compare", name: "Compare", tag: "Text", price: 284,
       pages: 11, links: 13, images: 28, maps: 0, priority: 1, animation: 1, updates: 3,
       meta: "11 pages",
       signature: "Tables that put options side by side",
@@ -207,7 +207,7 @@
       includes: ["11 pages", "13 link buttons", "Up to 28 pictures", "Comparison tables", "3 updates"]
     },
     {
-      key: "premium", name: "Premium", tag: "Custom", price: 399,
+      key: "premium", name: "Premium", tag: "Custom", price: 299,
       pages: 12, links: 14, images: 56, maps: 1, priority: 1, animation: 1, updates: 3,
       meta: "12 pages",
       signature: "Several ideas in one large custom site",
@@ -215,7 +215,7 @@
       includes: ["12 pages", "14 link buttons", "Up to 56 pictures", "Custom sections", "3 updates"]
     },
     {
-      key: "signature", name: "Signature", tag: "Bespoke", price: 449,
+      key: "signature", name: "Signature", tag: "Bespoke", price: 337,
       pages: 14, links: 16, images: 62, maps: 1, priority: 1, animation: 1, updates: 3,
       meta: "14 pages",
       signature: "Full bespoke layout and type",
@@ -223,7 +223,7 @@
       includes: ["14 pages", "16 link buttons", "Up to 62 pictures", "Bespoke layout", "3 updates"]
     },
     {
-      key: "signaturepro", name: "Signature Pro", tag: "Bespoke", price: 499,
+      key: "signaturepro", name: "Signature Pro", tag: "Bespoke", price: 374,
       pages: 16, links: 18, images: 68, maps: 1, priority: 1, animation: 1, updates: 3,
       meta: "16 pages",
       signature: "Bespoke plus extra pages and handover",
@@ -233,14 +233,14 @@
   ];
 
   var extras = {
-    page: 25,
-    link: 5,
-    image: 2,
-    map: 5,
-    priority: 7,
-    animation: 30,
-    update: { 1: 5, 2: 8, 3: 12 },
-    customBase: 30
+    page: 19,
+    link: 4,
+    image: 1,
+    map: 4,
+    priority: 5,
+    animation: 22,
+    update: { 1: 4, 2: 6, 3: 9 },
+    customBase: 22
   };
 
   function byKey(key) {

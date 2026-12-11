@@ -159,8 +159,8 @@
     </div>
   </footer>
 
-  <script src="assets/plans.js?v=2"></script>
-  <script src="assets/order-card.js?v=16"></script>
+  <script src="assets/plans.js?v=3"></script>
+  <script src="assets/order-card.js?v=17"></script>
   <script>
     (function () {
       "use strict";
@@ -250,10 +250,10 @@
       if (!plan.gold) {
         fieldsNode.innerHTML =
           '<div class="edit-fields">' +
-            selectField("Extra pages", "€25 each", optionList(pageOptions), "pages") +
-            selectField("Extra links", "€5 each", optionList(linkOptions), "links") +
-            selectField("Extra pictures", "€2 each", optionList(imageOptions), "images") +
-            (plan.updates < 3 ? selectField("Extra updates", "from €5", optionList(updateOptions), "updates") : "") +
+            selectField("Extra pages", "€19 each", optionList(pageOptions), "pages") +
+            selectField("Extra links", "€4 each", optionList(linkOptions), "links") +
+            selectField("Extra pictures", "€1 each", optionList(imageOptions), "images") +
+            (plan.updates < 3 ? selectField("Extra updates", "from €4", optionList(updateOptions), "updates") : "") +
           "</div>" +
           '<p class="edit-block-title">Extras inside your package</p>' +
           '<div class="maker-checks">' +
