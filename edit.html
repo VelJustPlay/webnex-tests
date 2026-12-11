@@ -18,8 +18,8 @@
       if (!window.__webnexReady) document.documentElement.classList.remove("js");
     }, 2500);
   </script>
-  <link rel="stylesheet" href="assets/styles.css?v=5">
-  <link rel="stylesheet" href="assets/liquid.css?v=6">
+  <link rel="stylesheet" href="assets/styles.css?v=6">
+  <link rel="stylesheet" href="assets/liquid.css?v=7">
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
@@ -30,17 +30,13 @@
         <img src="assets/logo-white.png" alt="WebNex" width="700" height="215">
       </a>
       <nav class="nav" id="primary-nav" aria-label="Main">
-        <a href="index.html#what">What we do</a>
+        <a href="index.html#process">How it works</a>
         <a href="demos.html">Examples</a>
         <a href="packages.html">Packages</a>
-        <a href="packages.html#custom">Custom</a>
-        <a href="index.html#faq">FAQ</a>
-        <a class="nav-panel-cta" href="packages.html">See all 26 packages</a>
+        <a href="index.html#contact">Contact</a>
+        <a class="nav-panel-cta" href="packages.html">Back to packages</a>
       </nav>
-      <a class="btn header-cta" href="packages.html">
-        All 26 packages
-        <svg class="icon" width="12" height="12" viewBox="0 0 12 12" fill="none" aria-hidden="true"><path d="M2.5 9.5 9.5 2.5M9.5 2.5H3.4M9.5 2.5V8.6" stroke="currentColor" stroke-width="1.4"/></svg>
-      </a>
+      <a class="btn header-cta" href="packages.html">Back to packages</a>
       <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="primary-nav" aria-label="Open menu">
         <span></span><span></span><span></span>
       </button>
@@ -51,7 +47,7 @@
     <section class="page-hero liquid-hero edit-hero">
       <div class="wrap">
         <div class="hero-top">
-          <p class="eyebrow"><span class="num">WebNex</span> Edit your order</p>
+          <p class="eyebrow">Edit your order</p>
           <span class="mono muted" data-hero-meta>Average price. Always negotiable.</span>
         </div>
         <h1 class="page-title">Make it<br><em>yours.</em></h1>
@@ -62,6 +58,13 @@
         <noscript>
           <p class="section-note">This page needs JavaScript to show your package and the price. Turn it on, or <a class="link-quiet" href="mailto:webnex.web@proton.me?subject=WebNex%20order">write to us</a>.</p>
         </noscript>
+        <nav class="flow" aria-label="Order steps">
+          <ol>
+            <li class="is-done"><a href="packages.html"><span class="flow__num">1</span><span><b>Pick a package</b><em>Change it any time.</em></span></a></li>
+            <li class="is-current"><span class="flow__num">2</span><span><b>Add extras</b><em>The total on the right follows.</em></span></li>
+            <li><span class="flow__num">3</span><span><b>Save and email</b><em>You keep the picture.</em></span></li>
+          </ol>
+        </nav>
       </div>
     </section>
 
@@ -79,7 +82,7 @@
             <p class="plan-card__meta" data-plan-meta>1 page</p>
             <p class="plan-card__desc" data-plan-desc>Loading your package.</p>
             <ul class="plan-card__list" data-plan-list></ul>
-            <a class="plan-card__change" href="packages.html">Change package</a>
+            <a class="plan-card__change" href="packages.html">All 26 packages</a>
           </article>
 
           <div class="edit-form liquid-card reveal">
@@ -103,7 +106,7 @@
           <p class="edit-sum__note" data-sum-note>Average price. The price stays negotiable.</p>
           <button class="btn btn--solid btn--wide btn--lg" type="button" data-save>Save picture and finish</button>
           <a class="edit-sum__fallback" href="packages.html" data-fallback>Nothing happens? Open the thank you page</a>
-          <p class="edit-sum__note">The button saves your order picture as a PNG file and then opens the thank you page. The email on the picture is always webnex.web@proton.me.</p>
+          <p class="edit-sum__note">This saves your order as a PNG picture and opens the thank you page. The email on the picture is always webnex.web@proton.me.</p>
         </aside>
       </div>
     </section>
@@ -114,7 +117,7 @@
       <div class="footer-top">
         <div class="footer-brand">
           <img src="assets/logo-black.png" alt="WebNex" width="700" height="215">
-          <p>A two-person web studio. We design and build websites for small businesses — negotiable prices, clean builds, files handed over.</p>
+          <p>A two-person web studio. We design and build websites for small businesses. Negotiable prices, clean builds, files handed over.</p>
         </div>
         <div class="footer-col">
           <h3>Site</h3>
@@ -133,7 +136,6 @@
             <li><a href="packages.html#packages">All 26 packages</a></li>
             <li><a href="edit.html?plan=onepage">OnePage €7</a></li>
             <li><a href="packages.html#custom">Build a custom order</a></li>
-            <li><a href="thanks.html">Thank you page</a></li>
           </ul>
         </div>
         <div class="footer-col">
